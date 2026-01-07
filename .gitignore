@@ -1,0 +1,78 @@
+## PROJECT
+
+spec.md
+mn2/*
+
+## DEVICE - MAC
+
+# General
+.DS_Store
+__MACOSX/
+.AppleDouble
+.LSOverride
+Icon[]
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+
+## XCODE
+
+# Xcode automatically generates this directory with a .xcworkspacedata file and xcuserdata
+# hence it is not needed unless you have added a package configuration file to your project
+
+*.xcodeproj
+*.xcworkspace
+
+# User settings
+xcuserdata/
+
+
+## SWIFT
+
+## Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+Packages/
+Package.pins
+Package.resolved
+
+.swiftpm
+
+.build/
+
+# CocoaPods
+Pods/
+# Add this line if you want to avoid checking in source code from the Xcode workspace
+
+
+# Carthage
+Carthage/Checkouts
+
+Carthage/Build/
+
+# fastlane
+# https://docs.fastlane.tools/best-practices/source-control/#source-control
+
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output~
